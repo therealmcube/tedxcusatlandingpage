@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEDx CUSAT | Ideas Worth Spreading</title>
+    <meta name="description" content="Join us for TEDx CUSAT. A day of inspiring talks, innovative ideas, and powerful stories. Ideas shape the future.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav id="navbar" class="nav-spirograph">
+        <div class="nav-container">
+            <div class="logo-stack">
+                <div class="logo" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center;">
+                    <div style="line-height: 1;"><span class="tedx">TED<sup>x</sup></span><span>CUSAT <span class="edition-text">7<sup>th</sup> edition</span></span></div>
+                    <div class="x-indep" style="font-size: 0.45rem; font-weight: 500; margin-top: 5px; letter-spacing: 0.5px; opacity: 0.9; text-transform: none; line-height: 1;"><span style="color:var(--primary-color); font-weight: 800; font-size: 0.6rem;">x</span> <span style="font-size: 0.55rem;">= independently organized TED event</span></div>
+                </div>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#about">About us</a></li>
+                <li><a href="#">Team</a></li>
+                <li><a href="#speakers">Speakers</a></li>
+                <li><a href="#tickets" class="btn-book-now">BOOK NOW</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="poster-hero">
+        <div class="poster-edge edge-top"></div>
+        <div class="poster-edge edge-bottom"></div>
+        <div class="poster-edge edge-left"></div>
+        <div class="poster-edge edge-right"></div>
+        
+        <div class="poster-container fade-in-up">
+            
+            <div class="poster-center-graphic">
+                <svg class="poster-x-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                    <defs>
+                        <pattern id="stripes" width="200" height="4" patternUnits="userSpaceOnUse">
+                            <rect width="200" height="2.5" fill="#E62B1E"></rect>
+                            <!-- Creating slight glitch effect by placing black rectangles randomly over stripes in a different pattern? Simple pattern is fine. -->
+                        </pattern>
+                        <mask id="x-mask">
+                            <!-- X shape -->
+                            <path d="M 20,20 L 70,20 L 100,75 L 130,20 L 180,20 L 125,100 L 180,180 L 130,180 L 100,125 L 70,180 L 20,180 L 75,100 Z" fill="white"/>
+                        </mask>
+                    </defs>
+                    <!-- Background for X -->
+                    <rect width="200" height="200" fill="url(#stripes)" mask="url(#x-mask)" />
+                    <!-- Adding some manual "glitch" horizontal lines outside the main X shape to mimic the poster -->
+                    <rect x="25" y="25" width="60" height="2" fill="#E62B1E" />
+                    <rect x="15" y="33" width="70" height="2.5" fill="#E62B1E" />
+                    <rect x="20" y="41" width="50" height="2" fill="#E62B1E" />
+                    <rect x="120" y="25" width="60" height="2" fill="#E62B1E" />
+                    <rect x="130" y="33" width="65" height="2.5" fill="#E62B1E" />
+                    <rect x="15" y="165" width="65" height="2" fill="#E62B1E" />
+                    <rect x="5" y="157" width="70" height="2.5" fill="#E62B1E" />
+                    <rect x="120" y="165" width="70" height="2" fill="#E62B1E" />
+                    <rect x="125" y="157" width="65" height="2.5" fill="#E62B1E" />
+                </svg>
+            </div>
+            
+            <div class="poster-title-overlay">
+                <h2>RESURGENCE</h2>
+            </div>
+            
+            <div class="poster-bottom-center">
+                <div class="poster-date">24.10.26</div>
+                <div class="poster-underline"></div>
+                <div class="poster-venue">SEMINAR COMPLEX</div>
+                <div class="poster-city">KOCHI</div>
+            </div>
+
+            <div class="poster-bottom-left">
+                <div class="poster-logo">
+                    <span class="poster-tedx">TED<sup>x</sup></span><br>
+                    <span class="location">CUSAT</span>
+                </div>
+                <div class="poster-disclaimer">
+                    <span class="poster-tedx-xs">x</span> <span class="dim">= independently organized TED event</span>
+                </div>
+            </div>
+            
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section about-section doodle-section">
+            <div class="container fade-in-scroll">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">About TED<sup>x</sup> CUSAT</h2>
+                        <div class="title-underline"></div>
+                        <p>TED<sup>x</sup>CUSAT is an independently organized TED event hosted by Cochin University of Science and Technology (CUSAT), Kerala, featuring diverse talks aimed at spreading innovative ideas. Since 2019, it has created a platform for speakers to share insights on entrepreneurship, technology, and personal growth, aiming to foster meaningful change and conversations in the community.</p>
+                        <h3>Key Aspects of TED<sup>x</sup>CUSAT</h3>
+                        <ul class="about-list">
+                            <li><strong>Themes & Evolution:</strong> The event has evolved from its inaugural theme "Un-Quintessential" (2019) to "Transcendence" (2022) and "Genesis: From Concept to Impact" (6th Edition, 2026).</li>
+                            <li><strong>Speaker Profiles:</strong> Past speakers include entrepreneurs like Kaif Muhammad, professionals like Dr. V. Venu IAS, scientists such as Dr. Sreeraj Gopi, and influential personalities like Prince Manvendra Singh Gohil.</li>
+                            <li><strong>Focus on Impact:</strong> The platform emphasizes transforming concepts into real-world impact, covering topics such as entrepreneurship, sustainability, and technological advancements.</li>
+                            <li><strong>Organization:</strong> It is a nonprofit initiative organized by students and staff at CUSAT.</li>
+                        </ul>
+                    </div>
+                    <div class="about-image glass-panel">
+                        <img src="https://images.unsplash.com/photo-1540317580384-e5d43616b9aa?q=80&w=1000&auto=format&fit=crop" alt="Audience at an event">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="speakers" class="section speakers-section dark-bg doodle-section">
+            <div class="container fade-in-scroll">
+                <h2 class="section-title center">Our Speakers for the 7<sup>th</sup> edition</h2>
+                <div class="title-underline center-underline"></div>
+                
+                <div class="speakers-grid">
+                    <!-- Speaker 1 -->
+                    <div class="card speaker-card">
+                        <div class="speaker-img">
+                            <img src="drvenuvias.jpg" alt="Dr. V. Venu IAS">
+                        </div>
+                        <div class="speaker-info">
+                            <h3>Dr. V. Venu IAS</h3>
+                            <p class="speaker-role">Chief Secretary, Govt of Kerala</p>
+                            <p class="speaker-topic">"Reimagining Public Administration"</p>
+                        </div>
+                    </div>
+                    <!-- Speaker 2 -->
+                    <div class="card speaker-card">
+                        <div class="speaker-img">
+                            <img src="kschitra.jpg" alt="K. S. Chithra">
+                        </div>
+                        <div class="speaker-info">
+                            <h3>K. S. Chithra</h3>
+                            <p class="speaker-role">Playback Singer</p>
+                            <p class="speaker-topic">"Music as a Universal Healing Language"</p>
+                        </div>
+                    </div>
+                    <!-- Speaker 3 -->
+                    <div class="card speaker-card">
+                        <div class="speaker-img">
+                            <img src="resulpookutty.jpeg" alt="Resul Pookutty">
+                        </div>
+                        <div class="speaker-info">
+                            <h3>Resul Pookutty</h3>
+                            <p class="speaker-role">Oscar-Winning Sound Designer</p>
+                            <p class="speaker-topic">"Finding the Sound of Silence"</p>
+                        </div>
+                    </div>
+                     <!-- Speaker 4 -->
+                     <div class="card speaker-card">
+                        <div class="speaker-img">
+                            <img src="shashitharoor.jpg" alt="Shashi Tharoor">
+                        </div>
+                        <div class="speaker-info">
+                            <h3>Shashi Tharoor</h3>
+                            <p class="speaker-role">Author & Politician</p>
+                            <p class="speaker-topic">"The Paradox of Modern India"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tickets" class="section tickets-section doodle-section">
+            <div class="container tickets-container fade-in-scroll">
+                <div class="tickets-content glass-panel-strong">
+                    <h2>Ready to be inspired?</h2>
+                    <p>Tickets are strictly limited to ensure an intimate and impactful experience. Secure your spot today.</p>
+                    <div class="ticket-options">
+                        <div class="ticket-card">
+                            <h3>Student Pass</h3>
+                            <div class="price">₹499</div>
+                            <ul class="ticket-features">
+                                <li>Full day access</li>
+                                <li>Refreshments included</li>
+                                <li>Networking session</li>
+                                <li>Event merchandise</li>
+                            </ul>
+                            <button class="btn-primary" onclick="alert('Checkout integration coming soon!')">Get Student Pass</button>
+                        </div>
+                        <div class="ticket-card premium-card">
+                            <div class="popular-tag">Most Popular</div>
+                            <h3>General Pass</h3>
+                            <div class="price">₹999</div>
+                            <ul class="ticket-features">
+                                <li>Priority seating access</li>
+                                <li>Gourmet lunch & refreshments</li>
+                                <li>Exclusive networking</li>
+                                <li>Premium event kit</li>
+                            </ul>
+                            <button class="btn-primary" onclick="alert('Checkout integration coming soon!')">Get General Pass</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-location" class="section dark-bg contact-map-section doodle-section">
+            <div class="container">
+                <div class="contact-map-grid">
+                    <!-- Left: Contact -->
+                    <div class="contact-block fade-in-scroll">
+                        <h2 class="contact-heading center-bold">Confused?</h2>
+                        <div class="contact-box">
+                            <h3 class="contact-name">MIDHUN MILTON</h3>
+                            <p class="contact-role">Associate &ndash; TED<sup>x</sup>CUSAT'26</p>
+                            <div class="contact-divider"></div>
+                            <p class="contact-phone">
+                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" class="phone-icon"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328z"/></svg> 
+                                +91 80758 38170
+                            </p>
+                        </div>
+
+                        <div class="aspire-section" style="margin-top: 4rem;">
+                            <h2 class="contact-heading center-bold">What do you aspire?</h2>
+                            <form class="aspire-form">
+                                <div class="form-group" style="margin-bottom: 2rem;">
+                                    <label for="aspire-name" style="display: block; margin-bottom: 0.8rem; font-size: 1.1rem; font-weight: 500;">Name</label>
+                                    <input type="text" id="aspire-name" placeholder="Your name" style="width: 100%; padding: 1rem; background: transparent; border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; border-radius: 4px; font-family: 'Inter', sans-serif;">
+                                </div>
+                                <div class="form-group" style="margin-bottom: 2rem;">
+                                    <label for="aspire-excites" style="display: block; margin-bottom: 0.8rem; font-size: 1.1rem; font-weight: 500;">Write what excites you!</label>
+                                    <textarea id="aspire-excites" rows="6" placeholder="Share your thoughts..." style="width: 100%; padding: 1rem; background: transparent; border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; border-radius: 4px; font-family: 'Inter', sans-serif; resize: vertical;"></textarea>
+                                </div>
+                                <button type="button" class="btn-primary" style="width: 100%;">Submit</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Right: Map -->
+                    <div class="map-block fade-in-scroll">
+                        <h2 class="contact-heading center-bold">Meet us here!</h2>
+                        <div class="location-text">
+                            <div class="loc-item">
+                                <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" class="pin-icon"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+                                <span>Seminar Complex, CUSAT, Kalamassery, Kerala 682022</span>
+                            </div>
+                        </div>
+                        <div class="google-map-container" style="margin-top: 1.5rem;">
+                            <iframe src="https://maps.google.com/maps?q=Seminar%20Complex,%20CUSAT,%20Kalamassery,%20Kerala%20682022&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0; border-radius: 4px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        
+                        <!-- Moved Sponsors Section to bottom right -->
+                        <div class="sponsors-container" style="margin-top: 4rem;">
+                            <h2 class="contact-heading center-bold" style="margin-bottom: 1.5rem;">Sponsors</h2>
+                            
+                            <div class="sponsors-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                                <div class="sponsor-logo transition-hover" style="background: #fff; border-radius: 8px; padding: 0.8rem; display: flex; justify-content: center; align-items: center; aspect-ratio: 16/9; box-shadow: 0 4px 20px rgba(0,0,0,0.4); transition: transform 0.3s ease;">
+                                    <img src="sponsor1.png" alt="Infopark, Kerala" style="max-width: 90%; max-height: 90%; object-fit: contain;">
+                                </div>
+                                <div class="sponsor-logo transition-hover" style="background: #fff; border-radius: 8px; padding: 0.8rem; display: flex; justify-content: center; align-items: center; aspect-ratio: 16/9; box-shadow: 0 4px 20px rgba(0,0,0,0.4); transition: transform 0.3s ease;">
+                                    <img src="sponsor2.png" alt="RedTeam Hacker Academy" style="max-width: 90%; max-height: 90%; object-fit: contain;">
+                                </div>
+                                <div class="sponsor-logo transition-hover" style="background: #fff; border-radius: 8px; padding: 0.8rem; display: flex; justify-content: center; align-items: center; aspect-ratio: 16/9; box-shadow: 0 4px 20px rgba(0,0,0,0.4); transition: transform 0.3s ease;">
+                                    <img src="sponsor3.jpg" alt="Tinkerhub" style="max-width: 90%; max-height: 90%; object-fit: contain;">
+                                </div>
+                                <div class="sponsor-logo transition-hover" style="background: #fff; border-radius: 8px; padding: 0.8rem; display: flex; justify-content: center; align-items: center; aspect-ratio: 16/9; box-shadow: 0 4px 20px rgba(0,0,0,0.4); transition: transform 0.3s ease;">
+                                    <img src="sponsor4.png" alt="GTech Mulearn" style="max-width: 90%; max-height: 90%; object-fit: contain;">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <style>
+        .sponsor-logo:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 25px rgba(255, 255, 255, 0.1) !important;
+        }
+    </style>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo" style="display: flex; flex-direction: column; align-items: flex-start; justify-content: center;">
+                <div style="line-height: 1;"><span class="tedx">TED<sup>x</sup></span><span>CUSAT <span class="edition-text">7<sup>th</sup> edition</span></span></div>
+                <div class="x-indep" style="font-size: 0.60rem; font-weight: 500; margin-top: 4px; letter-spacing: 0.5px; opacity: 0.9; text-transform: none; line-height: 1;"><span style="color:var(--primary-color); font-weight: 800; font-size: 0.75rem;">x</span> <span style="font-size: 0.65rem;">= independently organized TED event</span></div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#speakers">Speakers</a></li>
+                    <li><a href="#tickets">Tickets</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/tedxcusat/" target="_blank" aria-label="Instagram">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.036 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg>
+                    </a>
+                    <a href="https://www.facebook.com/tedxcusat21/" target="_blank" aria-label="Facebook">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/company/tedxcusat2025/?originalSubdomain=in" target="_blank" aria-label="LinkedIn">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>This independent TED<sup>x</sup> event is operated under license from TED.</p>
+            <p>&copy; 2026 TED<sup>x</sup> CUSAT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
